@@ -78,6 +78,6 @@ Z.-Q. Luo, W.-K. Ma, A. M.-C. So, Y. Ye and S. Zhang, "Semidefinite Relaxation o
 
 ## Authors
 
-Miguel Robles Uriel and <!-- co-author -->
+Nicolás Cárdenas Chiva and Miguel Robles Uriel 
 
 MSc Electrical Engineering (Signals, Networking and Sensing), TU Delft.
